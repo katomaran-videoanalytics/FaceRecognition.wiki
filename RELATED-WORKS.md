@@ -54,6 +54,8 @@ http://download.tensorflow.org/example_images/flower_photos.tgz
 NOT FOUNDED BECAUSE IT IS USED FOR OBJECT DETECTION HENCE WE USED FOR ANIMAL DETECTION
 
 
+6 METHOD: https://medium.com/@ageitgey/machine-learning-is-fun-part-4-modern-face-recognition-with-deep-learning-c3cffc121d78
+
 
 NEC:https://www.nec.com/en/global/rd/research/facerecognition/technologies.html
 
