@@ -45,7 +45,7 @@ http://download.tensorflow.org/example_images/flower_photos.tgz
 **ACCURACCY**
 NOT FOUNDED BECAUSE IT IS USED FOR OBJECT DETECTION HENCE WE USED FOR ANIMAL DETECTION
 
-
+NEC:https://www.nec.com/en/global/rd/research/facerecognition/technologies.html
 
 
 
