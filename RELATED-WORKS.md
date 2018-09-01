@@ -36,9 +36,9 @@ https://github.com/davidsandberg/facenet
 ARCHITECTURE:
 Inception ResNet v1
 **DATA SET**
-CASIA-WebFace:
-IMAGES:453453
-CLASSES:10575
+VGGFace2
+IMAGES:3.3M
+CLASSES:9000
 **ACCURACY**
 0.9905
 
