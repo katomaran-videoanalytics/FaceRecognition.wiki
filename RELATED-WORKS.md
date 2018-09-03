@@ -12,7 +12,8 @@ EPOCH=25
 
 **2**.**METHOD:**
 FACE RECOGNITION
-https://www.pyimagesearch.com/2018/06/18/face-recognition-with-opencv-python-and-deep-learning/**DATA SET**
+https://www.pyimagesearch.com/2018/06/18/face-recognition-with-opencv-python-and-deep-learning/
+**DATA SET**
 6-CLASS
 TOTAL IMAGES:210
 **ACCURACY**
