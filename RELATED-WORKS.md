@@ -57,6 +57,9 @@ NOT FOUNDED BECAUSE IT IS USED FOR OBJECT DETECTION HENCE WE USED FOR ANIMAL DET
 **6**. **METHOD:** https://medium.com/@ageitgey/machine-learning-is-fun-part-4-modern-face-recognition-with-deep-learning-c3cffc121d78
 
 
+**7**.**METHOD**:http://www.python36.com/face-detection-matching-using-facenet/
+
+
 NEC:https://www.nec.com/en/global/rd/research/facerecognition/technologies.html
 
 
