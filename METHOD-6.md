@@ -9,10 +9,18 @@ posing and projecting face(turned different directions look):face land mark esti
 https://gist.github.com/ageitgey/82d0ea0fdb56dc93cb9b716e7ceb364b
 
 train Deep convolution Neural Network
-we are going to train it to generate 128 measurements for each face
+we are going to train it to generate 128 measurements for each face using triplet function
 
 
-continue...
+encoding our face image 
+this is done by openface already . w can use directly
+https://github.com/cmusatyalab/openface/tree/master/models/openface
+So all we need to do ourselves is run our face images through their pre-trained network to get the 128 measurements for each face
+(https://gist.github.com/ageitgey/ddbae3b209b6344a458fa41a3cf75719)
+
+
+
+
 
 
 
