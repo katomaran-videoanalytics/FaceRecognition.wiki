@@ -4,4 +4,5 @@
 **link2**:https://gavin.coffee/2017/11/04/face-recognition/(api services)
 
 
-**link3**:https://pythonhosted.org/bob.bio.face/index.html#bob-bio-face(method of implementation)
+**link3**:https://pythonhosted.org/bob.bio.face/index.html#bob-bio-face  
+(method of implementation)
