@@ -6,3 +6,8 @@
 
 **link3**:https://pythonhosted.org/bob.bio.face/index.html#bob-bio-face  
 (method of implementation)
+
+
+**link4**:https://blog.novatec-gmbh.de/created-face-recognition-model/
+
+**link5**:https://github.com/ydwen/caffe-face/tree/caffe-face/python
