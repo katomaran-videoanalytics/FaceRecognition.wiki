@@ -1,10 +1,26 @@
+**METHODS EMPLOYED**
 Deep face recognition with Keras, Dlib and OpenCV:
 
 
 approch by facenet using 128 embedding vector(https://arxiv.org/abs/1503.03832) with modification by openface based on 6 th method. keras for implementing cnn.
 
+**CNN**
+
 model:nn4.small2
+
 param:3733968
+
+
+**INPUT**
+preprocessing:
+
+input images are aligned by opencv and DLib
+
+**CNN ARCHITECTURE AND TRAINING**
+
+nn4.small2
+
+This  uses a Keras implementation of that model whose definition was taken from the Keras-OpenFace project.
 
 it’s only useful to know that there is a fully connected layer with 128 hidden units followed by an L2 normalization layer on top of the convolutional base.These two top layers are referred to as the embedding layer from which the 128-dimensional embedding vectors can be obtained.
 
@@ -14,23 +30,32 @@ The OpenFace project provides pre-trained models that were trained with the publ
 
 
 
-custom dataset:
+**custom dataset**:
+
 dataset: consists of 100 face images of 10 identities.
 
-alignment:
-aligned 96x96 RGB face
+**alignment**:
+its done by Dlib for face detection 
+
+opencv for  image transformation and cropping to produce aligned 96x96 RGB face images.
+
 Let’s implement face detection, transformation and cropping as align_image function for later reuse
 
-embedding vectors:
+align method1 process
+
+**embedding vectors**:
+
 Embedding vectors can now be calculated by feeding the aligned and scaled images into the pre-trained network
 
+by triplet loss function
 
-distance thershold:
+
+**distance thershold**:
 To find the optimal value for τ, the face verification performance must be evaluated on a range of distance threshold values. At a given threshold, all possible embedding vector pairs are classified as either same identity or different identity and compared to the ground truth. Since we’re dealing with skewed classes (much more negative pairs than positive pairs), we use the F1 score as evaluation metric instead of accuracy.
 
 
 
-face recognition:
+**face recognition**:
 
 Given an estimate of the distance threshold τ, face recognition is now as simple as calculating the distances between an input embedding vector and all embedding vectors in a database. 
 
