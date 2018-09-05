@@ -91,6 +91,6 @@ deep convolutional networks:
 Inception Resnet V1
 
 DOUBT:
-whrere the triplet loss we are using ?????
+where the triplet loss we are using ?????
    MY GUESS IS THEY ARE USING IN TRAINING PROCESS 
 
