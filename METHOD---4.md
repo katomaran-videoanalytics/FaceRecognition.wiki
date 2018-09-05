@@ -4,7 +4,7 @@ IT USES FACENET,DEEP FACE RECOGNITION
 
 **DATASET**
 
-VGGFAEC2 
+VGGFAEC2 (https://www.robots.ox.ac.uk/%7Evgg/data/vgg_face2/)
 
 **CNN**
 
