@@ -60,6 +60,14 @@ NOT FOUNDED BECAUSE IT IS USED FOR OBJECT DETECTION HENCE WE USED FOR ANIMAL DET
 
 **7**.**METHOD**:http://www.python36.com/face-detection-matching-using-facenet/
 
+**8**.**METHOD**: 
+https://medium.com/@williamkoehrsen/facial-recognition-using-googles-convolutional-neural-network-5aa752b4240e
+
+**Dataset**: http://vis-www.cs.umass.edu/lfw/lfw-deepfunneled.tgz
+
+
+**The maximum accuracy achieved: 70%**
+
 
 NEC:https://www.nec.com/en/global/rd/research/facerecognition/technologies.html
 
