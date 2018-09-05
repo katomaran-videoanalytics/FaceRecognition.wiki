@@ -19,7 +19,7 @@ dlib face landmark predictor are used to localize and represent salient region o
 These annotations are part of the 68 point iBUG 300-W dataset which the dlib facial landmark predictor was trained on.
 
 
-EXTRA:
+THERE IS ANOTHER ALTERNATE EXTRA:
 
 
 It’s important to note that other flavors of facial landmark detectors exist, including the 194 point model that can be trained on the HELEN dataset.
@@ -91,6 +91,6 @@ deep convolutional networks:
 Inception Resnet V1
 
 DOUBT:
-whrere the triplet loss we are using ?
-and what the neural network?
+whrere the triplet loss we are using ?????
+   MY GUESS IS THEY ARE USING IN TRAINING PROCESS 
 
