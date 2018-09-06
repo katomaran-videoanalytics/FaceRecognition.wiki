@@ -10,7 +10,7 @@ VGGFAEC2 (https://www.robots.ox.ac.uk/%7Evgg/data/vgg_face2/)
 
 INCEPTION-RESNET-V1 MODEL TO TRAIN AS A CLASSIFIER
 
-**REASON FOR GOING TO DLIB FACE DETECTOR**:
+**REASON FOR GOING TO MTCNN FACE DETECTOR**:
 
 the Dlib face detector misses some of the hard examples (partial occlusion, silhouettes, etc). This makes the training set to "easy" which causes the model to perform worse on other benchmarks. To solve this, other face landmark detectors has been tested. One face landmark detector that has proven to work very well in this setting is the Multi-task CNN. A Matlab/Caffe implementation can be found here and this has been used for face alignment with very good results. A Python/Tensorflow implementation of MTCNN can be found here. This implementation does not give identical results to the Matlab/Caffe implementation but the performance is very similar.
 
