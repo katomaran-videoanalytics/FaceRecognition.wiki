@@ -11,3 +11,6 @@
 **link4**:https://blog.novatec-gmbh.de/created-face-recognition-model/
 
 **link5**:https://github.com/ydwen/caffe-face/tree/caffe-face/python
+
+**tf tutorials**:
+https://www.datacamp.com/community/tutorials/cnn-tensorflow-python
