@@ -14,3 +14,6 @@
 
 **tf tutorials**:
 https://www.datacamp.com/community/tutorials/cnn-tensorflow-python
+
+**train from scratch**:
+https://github.com/tensorflow/models/blob/master/research/inception/README.md#how-to-construct-a-new-dataset-for-retraining1
