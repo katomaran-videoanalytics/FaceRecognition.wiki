@@ -9,3 +9,8 @@ https://blog.metaflow.fr/tensorflow-how-to-freeze-a-model-and-serve-it-with-a-py
 **CSV creation**:
 
 https://pythonspot.com/files-spreadsheets-csv/
+
+
+**AI blog**:
+
+https://github.com/metaflow-ai/blog
