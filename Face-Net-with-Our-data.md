@@ -1,12 +1,14 @@
 **DATA SET**: 
 
-dataset alignment method:
+dataset alignment method:MTCNN
 
 **TRAIN** : 4 classes,109 images
-** url**
+
+**url**:https://github.com/katomaran-videoanalytics/kato-face/tree/master/align-data/aligned-train
 
 **TEST** : 4 classes,21 images
-url
+
+**url**:https://github.com/katomaran-videoanalytics/kato-face/tree/master/align-data/aligned-test
 
 both the data set are aligned.
 
@@ -16,7 +18,7 @@ download the model given using this link: https://drive.google.com/open?id=11zWi
 
 method for restoring:
 
-we want to restore the model when we gonna train the classifier
+refer this link : https://github.com/davidsandberg/facenet/wiki/Train-a-classifier-on-own-images
 
 
 **TRAIN CLASSIFIER**:
@@ -25,17 +27,20 @@ we want to restore the model when we gonna train the classifier
 
 after the training completed this will give a .pkl file 
 
-i had attached the .pkl file in my repository checkit
+pickle file link : https://github.com/katomaran-videoanalytics/kato-face/blob/master/train-classifier/kato.pkl
+
+Train accuracy:
+
 
 **TEST CLASSIFIER** :
 
 **DATASET**: aligned test dataset
 
-url:
 
-give the .pkl file as input.
 
-it will give the test accuracy
+give the .pkl file as input : https://github.com/katomaran-videoanalytics/kato-face/blob/master/train-classifier/kato.pkl.
+
+ test accuracy :1.00
 
 **PREDICTION**:
 
