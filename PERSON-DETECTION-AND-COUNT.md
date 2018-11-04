@@ -12,3 +12,10 @@ An object tracker, on the other hand, will accept the input (x, y)-coordinates o
    2. Track the object as it moves around a video stream, predicting the new object location in the next frame based on various attributes of the frame (gradient, optical flow, etc.) object tracking algorithms include MedianFlow, MOSSE, GOTURN, kernalized correlation filters, and discriminative correlation filters, 
 
 OBJECT TRACKING ALGORITHM USED:"centroid tracking "
+
+
+REFERED LINKS:
+https://www.pyimagesearch.com/2018/07/23/simple-object-tracking-with-opencv/
+
+https://www.pyimagesearch.com/2018/08/13/opencv-people-counter/
+
