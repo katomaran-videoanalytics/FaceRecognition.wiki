@@ -1,0 +1,60 @@
+# Data set : 
+Data set contains two type train-data and test-data
+train-data contains 4 classes named akila(183 images),janakalakshmi(183),letchumi(183),ramesh(269)
+and test data contains 20 images for each classes
+this images are not aligned .
+
+# Alignment process:
+Aligned-train data
+
+The data -set is aligned using “align_dataset_mtcnn.py” script
+hence we get aligned-train images which contains 
+182 images for -akila
+181 images for janakalkshmi
+164 images for letchumi
+121 images for ramesh
+
+
+
+
+aligned-test data
+
+20(akila),20(janakalakshmi),19(letchumi),10(rameh)
+
+
+
+# Training Classifier:
+
+the aligned-train images are used for the training , the training process is done by “classifier.py” script it will return a .pkl file 
+here it is saved as phase2.pkl
+
+input to the scripts are: model dir
+alignrd train images.
+pickle file name with .pkl extension
+
+Link:
+
+
+# Testing the classfier:
+input:
+
+the test is done with aligned-test data set  as input
+.pkl file 
+model dir 
+
+# Demo video:
+
+ link:
+i will share the link 
+
+# Feature Exraction results:
+
+the features of the images are calculated by the “export_embedding.py” script it gives embedding.npy and labels.numpy file
+
+# SVM classifier result:
+
+the embeddings .npy is feed as input(x) to the svm classfier and the labels.npy as y(labels). the confusion matrix ,classification result is obtained.
+"basic.py script"
+
+
+# output:
