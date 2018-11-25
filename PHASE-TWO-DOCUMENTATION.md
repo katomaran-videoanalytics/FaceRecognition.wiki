@@ -58,3 +58,7 @@ the embeddings .npy is feed as input(x) to the svm classfier and the labels.npy 
 
 
 # output:
+
+output for images:
+
+ Refer the link: https://drive.google.com/open?id=1EdC82Al4y2nRMDutuu3RmVUouZD7rqxS
