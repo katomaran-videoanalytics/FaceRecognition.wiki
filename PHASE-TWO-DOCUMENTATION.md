@@ -8,7 +8,7 @@ this images are not aligned .
 Aligned-train data
 
 The data -set is aligned using “align_dataset_mtcnn.py” script
-hence we get aligned-train images which contains 
+this gives aligned-train images which contains 
 182 images for -akila
 181 images for janakalkshmi
 164 images for letchumi
@@ -32,7 +32,7 @@ input to the scripts are: model dir
 alignrd train images.
 pickle file name with .pkl extension
 
-Link:
+Link for pickle file:https://drive.google.com/open?id=11iWZ0GkDPSXwhpaJtV7MRUPST_gfy2SE
 
 
 # Testing the classfier:
@@ -62,3 +62,6 @@ the embeddings .npy is feed as input(x) to the svm classfier and the labels.npy 
 output for images:
 
  Refer the link: https://drive.google.com/open?id=1EdC82Al4y2nRMDutuu3RmVUouZD7rqxS
+https://drive.google.com/open?id=1iVxFRlVEY4_gFJSOaxt0SKqVM3ZSlwG3
+https://drive.google.com/open?id=1JwHp6a2ZpnY8wVsnkGQc3IOCkwAm1ifN
+https://drive.google.com/open?id=19lN4BNGREhqRoyQO6IkWigSEtJvz5Y7Q
