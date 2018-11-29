@@ -12,3 +12,5 @@ It makes a refinement of the result to eliminate most of false detections and ag
 **IMPLEMENTATION**
 
 see the link for implementation (https://medium.com/wassa/modern-face-detection-based-on-deep-learning-using-python-and-mxnet-5e6377f22674)
+
+https://github.com/pangyupo/mxnet_mtcnn_face_detection
