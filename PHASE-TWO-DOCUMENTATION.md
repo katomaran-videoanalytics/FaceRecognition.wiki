@@ -1,8 +1,12 @@
 # Data set : 
-Data set contains two type train-data and test-data
-train-data contains 4 classes named akila(183 images),janakalakshmi(183),letchumi(183),ramesh(269)
-and test data contains 20 images for each classes
+
+Data set contains two types: train-data and test-data
+train-data contains 4 classes named : akila(183 images),janakalakshmi(183),letchumi(183),ramesh(269)
+test data contains 20 images for each classes
 this images are not aligned .
+
+total number of images in train: 818
+total number of images in test: 81
 
 # Alignment process:
 Aligned-train data
@@ -14,33 +18,35 @@ this gives aligned-train images which contains
 164 images for letchumi
 121 images for ramesh
 
-
-
-
 aligned-test data
 
 20(akila),20(janakalakshmi),19(letchumi),10(rameh)
 
+total number of aligned train images:648
+total number of aligned test images :69
+
+some images are skipped during alignment process, total number of skipped images for train:170
+total number of skipped images for test:12
 
 
 # Training Classifier:
 
 the aligned-train images are used for the training , the training process is done by “classifier.py” script it will return a .pkl file 
-here it is saved as phase2.pkl
+here it is saved as classifier.pkl
 
-input to the scripts are: model dir
+input to the scripts are: pretrained-model
 alignrd train images.
 pickle file name with .pkl extension
 
-Link for pickle file:https://drive.google.com/open?id=11iWZ0GkDPSXwhpaJtV7MRUPST_gfy2SE
+Link for pickle file : https://drive.google.com/open?id=11iWZ0GkDPSXwhpaJtV7MRUPST_gfy2SE
 
 
 # Testing the classfier:
 input:
 
-the test is done with aligned-test data set  as input
-.pkl file 
-model dir 
+ aligned-test data set 
+classifier.pkl file 
+pre-trainedmodel
 
 # Demo video:
 
